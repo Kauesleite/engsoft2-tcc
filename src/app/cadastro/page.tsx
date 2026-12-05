@@ -7,7 +7,7 @@ export default async function Cadastro({ searchParams }: { searchParams: Promise
   const sp = await searchParams;
   return (
     <div className="mx-auto max-w-lg">
-      <p className="rotulo-mono text-verde-700">RF01 · Cadastro de usuário</p>
+      <p className="rotulo-mono text-verde-700">Cadastro de usuário</p>
       <h1 className="mb-5 mt-1 text-3xl font-extrabold text-grafite-900">Criar conta</h1>
       <Aviso erro={sp.erro} />
       <form action={cadastrar} className="space-y-4 rounded-xl border border-gelo bg-white p-5 shadow-sm">

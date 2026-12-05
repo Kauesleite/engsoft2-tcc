@@ -57,9 +57,9 @@ export default async function PaginaEtapa({ params, searchParams }: { params: Pr
         <div className="space-y-5 lg:col-span-3">
           {podeAvaliar && (
             <Cartao className="border-ouro-500/60 bg-ouro-100/40">
-              <p className="rotulo-mono text-ouro-700">UC06 · Avaliar entrega</p>
+              <p className="rotulo-mono text-ouro-700">Avaliar entrega</p>
               <h2 className="mb-1 mt-1 text-lg font-extrabold">Versão {etapa.ultimaEntrega!.versao} aguarda sua avaliação</h2>
-              <p className="mb-4 text-xs text-aco">Somente o orientador vinculado ao TCC pode aprovar ou solicitar alterações (RN09).</p>
+              <p className="mb-4 text-xs text-aco">Somente o orientador vinculado ao TCC pode aprovar ou solicitar alterações.</p>
               <form action={avaliarAction} className="space-y-3">
                 <input type="hidden" name="tccId" value={tcc.id} />
                 <input type="hidden" name="etapaId" value={etapa.id} />
@@ -80,12 +80,12 @@ export default async function PaginaEtapa({ params, searchParams }: { params: Pr
 
           {podeEnviar && (
             <Cartao>
-              <p className="rotulo-mono text-verde-700">UC05 · Submeter etapa</p>
+              <p className="rotulo-mono text-verde-700">Submeter etapa</p>
               <h2 className="mb-1 mt-1 text-lg font-extrabold">{prox === 1 ? "Enviar primeira versão" : `Enviar nova versão (v${prox})`}</h2>
               <p className="mb-4 text-xs text-aco">
                 {prox === 1
                   ? "Qualquer integrante do TCC pode enviar, em qualquer ordem de etapa."
-                  : "A versão anterior continua registrada: novas versões nunca apagam o histórico (RN12, RNF06)."}
+                  : "A versão anterior continua registrada: novas versões nunca apagam o histórico."}
               </p>
               <form action={submeterEtapaAction} className="space-y-3" encType="multipart/form-data">
                 <input type="hidden" name="tccId" value={tcc.id} />
@@ -108,7 +108,7 @@ export default async function PaginaEtapa({ params, searchParams }: { params: Pr
             <Cartao className="bg-verde-50">
               <p className="text-sm">
                 {etapa.situacao === "APROVADA"
-                  ? "✓ Etapa aprovada pelo orientador: não aceita novas submissões (RN10)."
+                  ? "✓ Etapa aprovada pelo orientador: não aceita novas submissões."
                   : "◔ Há uma entrega aguardando avaliação. Você poderá enviar outra versão se o orientador solicitar alterações."}
               </p>
             </Cartao>
@@ -122,7 +122,7 @@ export default async function PaginaEtapa({ params, searchParams }: { params: Pr
         </div>
 
         <div className="lg:col-span-2">
-          <SecaoTitulo contagem={etapa.entregas.length}>Histórico (UC07)</SecaoTitulo>
+          <SecaoTitulo contagem={etapa.entregas.length}>Histórico</SecaoTitulo>
           {historico.length === 0 ? (
             <p className="rounded-lg border border-dashed border-gelo bg-white/60 px-4 py-6 text-center text-sm text-aco">Nenhuma versão enviada ainda.</p>
           ) : (

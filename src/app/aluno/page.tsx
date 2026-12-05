@@ -30,7 +30,7 @@ export default async function PainelAluno({ searchParams }: { searchParams: Prom
                 <p className="text-sm">
                   <strong>{c.convidante}</strong> convidou você para formar dupla no TCC <strong>“{c.titulo}”</strong>.
                 </p>
-                <p className="mt-1 text-xs text-aco">O vínculo só será efetivado se você aceitar (RN03). Enviado {haQuanto(c.criado_em)}.</p>
+                <p className="mt-1 text-xs text-aco">O vínculo só será efetivado se você aceitar. Enviado {haQuanto(c.criado_em)}.</p>
                 <form action={responderDuplaAction} className="mt-3 flex flex-wrap gap-2">
                   <input type="hidden" name="conviteId" value={c.id} />
                   <button name="decisao" value="aceitar" className="min-h-11 rounded-lg bg-verde-900 px-4 text-sm font-semibold text-white hover:bg-verde-700">
@@ -48,7 +48,7 @@ export default async function PainelAluno({ searchParams }: { searchParams: Prom
 
       {!tcc || !linha ? (
         <Cartao className="text-center">
-          <p className="rotulo-mono text-verde-700">UC01 · Cadastrar pré-projeto</p>
+          <p className="rotulo-mono text-verde-700">Cadastrar pré-projeto</p>
           <h2 className="mt-1 text-xl font-extrabold">Você ainda não tem um TCC cadastrado</h2>
           <p className="mx-auto mt-2 max-w-md text-sm text-aco">
             Cadastre seu pré-projeto para começar. Depois você poderá convidar um colega (dupla) e o professor orientador.

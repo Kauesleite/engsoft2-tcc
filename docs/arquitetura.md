@@ -1,6 +1,6 @@
 # ProTCC · Arquitetura (Eixo 5)
 
-Resumo para a apresentação. As mesmas figuras aparecem, desenhadas, na tela **Modelagem** do sistema (`/sobre`).
+Resumo para a apresentação. As mesmas ideias estão nos slides do seminário; o sistema em si não mostra códigos da disciplina.
 
 ## 1. Componentes (monólito modular em camadas, ADR-02)
 
@@ -54,6 +54,6 @@ flowchart LR
 | `/coordenacao` | 218 ms | 466 ms | 765 ms | 20/20 |
 | `/coordenacao?filtro=alertas` | 208 ms | 316 ms | 325 ms | 20/20 |
 | `/coordenacao/auditoria` | 221 ms | 319 ms | 328 ms | 20/20 |
-| `/sobre` | 308 ms | 326 ms | 423 ms | 20/20 |
+| página de arquitetura (removida depois da medição) | 308 ms | 326 ms | 423 ms | 20/20 |
 
 Tempo medido do navegador até receber o HTML completo, já com a aplicação aquecida. A primeira requisição após um período sem uso (partida a frio da Vercel e da Neon) pode levar alguns segundos; é um limite conhecido do plano gratuito (ADR-03).

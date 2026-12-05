@@ -16,7 +16,7 @@ export default async function Auditoria({ searchParams }: { searchParams: Promis
   const params = (extra: Record<string, string>) => new URLSearchParams({ ...(acao && { acao }), ...(q && { q }), ...extra }).toString();
   return (
     <>
-      <Titulo sub="RNF05 · Cada ação crítica registra quem, quando e o quê. Os registros são imutáveis: o banco recusa alteração e exclusão.">Registro de auditoria</Titulo>
+      <Titulo sub="Cada ação crítica registra quem, quando e o quê. Os registros são imutáveis: o banco recusa alteração e exclusão.">Registro de auditoria</Titulo>
 
       <form method="get" className="mb-5 grid gap-3 rounded-xl border border-gelo bg-white p-4 sm:grid-cols-[1fr_1fr_auto] sm:items-end" role="search" aria-label="Filtrar auditoria">
         <label className="block">

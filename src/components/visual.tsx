@@ -73,7 +73,7 @@ export function SecaoTitulo({ children, contagem }: { children: React.ReactNode;
     <h2 className="mb-3 flex items-center gap-3 text-base font-bold text-grafite-900">
       <span className="rotulo-mono text-verde-900">{children}</span>
       {contagem !== undefined && <span className="rounded-full bg-verde-900 px-2 py-0.5 text-xs font-bold text-white">{contagem}</span>}
-      <span className="grafismo-claro h-2.5 flex-1" aria-hidden />
+      <span className="grafismo-claro flex-1" aria-hidden />
     </h2>
   );
 }

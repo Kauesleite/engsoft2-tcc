@@ -156,7 +156,7 @@ engsoft2-tcc/
 │   ├── services/      # submissão, avaliação, convites, consultas, notificação, auditoria
 │   ├── lib/           # sessão e formatação
 │   ├── components/    # componentes de interface
-│   └── app/           # telas (aluno, professor, coordenação, TCC/etapa, auditoria, modelagem)
+│   └── app/           # telas (aluno, professor, coordenação, TCC/etapa, auditoria, conta)
 ├── tests/             # testes automatizados (Vitest)
 └── docs/              # Missões 1–4, ADRs, roteiro, deploy, apresentação
 ```

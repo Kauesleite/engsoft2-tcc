@@ -11,7 +11,7 @@ export default async function NovoPreProjeto({ searchParams }: { searchParams: P
   const sp = await searchParams;
   return (
     <div className="mx-auto max-w-2xl">
-      <p className="rotulo-mono text-verde-700">UC01 · RF02 · Cadastrar pré-projeto</p>
+      <p className="rotulo-mono text-verde-700">Cadastrar pré-projeto</p>
       <h1 className="mb-1 mt-1 text-3xl font-extrabold">Novo pré-projeto de TCC</h1>
       <p className="mb-5 text-sm text-aco">As 7 etapas do trabalho serão criadas automaticamente. Em seguida você convida o orientador e, se quiser, um colega para a dupla.</p>
       <Aviso erro={sp.erro} />

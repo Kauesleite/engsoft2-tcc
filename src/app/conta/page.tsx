@@ -12,7 +12,7 @@ export default async function Conta({ searchParams }: { searchParams: Promise<{ 
   const demo = demoAtiva() && ehContaDemo(u.email);
   return (
     <div className="mx-auto max-w-xl">
-      <Titulo sub="RNF01 · Seus dados de acesso. A alteração de senha fica registrada na auditoria.">Minha conta</Titulo>
+      <Titulo sub="Seus dados de acesso. A alteração de senha fica registrada na auditoria.">Minha conta</Titulo>
       <Aviso ok={sp.ok} erro={sp.erro} />
       <Cartao className="mb-5">
         <dl className="grid grid-cols-[7rem_1fr] gap-y-2 text-sm">

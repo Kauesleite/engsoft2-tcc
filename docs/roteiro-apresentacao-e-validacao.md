@@ -45,8 +45,8 @@ Ordem pensada para contar a história do problema (Missão 1) até a solução, 
 | 11 | **Gabriela → Aceitar dupla** | O TCC do Felipe vira "Em dupla" | UC02, RN03: vínculo só após aceite; RN01: máximo de 2. |
 | 12 | **Coordenação** (`/coordenacao`) | KPIs, barra de situação das etapas, filtros (Com alerta / Sem orientador), alertas por TCC | UC10/RF15, RNF03. "Alertas" são indicadores (ainda sem prazos por etapa). |
 | 13 | **Auditoria** (`/coordenacao/auditoria`) | Quem, quando e o quê de cada ação | RNF05. Registros imutáveis. |
-| 14 | **Modelagem** (`/sobre`) | Elementos da Missão 4 → arquivos; D06–D11 → situação; UC → telas | Rastreabilidade: modelo → código. ADR-01 e ADR-02 em `docs/adr`. |
-| 15 | **Terminal:** `npm test` | 30 testes verdes | RNF06 verificado até no banco (triggers). Conformidade do ADR-01 e do ADR-02. |
+| 14 | **Slides do seminário** (arquitetura e evidências) | Diagrama de camadas, decisões (ADR-01 a 03) e RNF03 medido | O sistema é apresentado como em produção: os códigos da disciplina ficam nos slides e em `docs/`, não nas telas. |
+| 15 | **Terminal:** `npm test` | 46 testes verdes | RNF06 verificado até no banco (triggers). Conformidade do ADR-01 e do ADR-02. |
 
 **Dica de fala:** sempre dizer o ID (RF, RN, RNF, UC, D) enquanto clica: o professor reconhece o material das Missões 2 a 4.
 

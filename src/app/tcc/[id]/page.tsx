@@ -56,7 +56,7 @@ export default async function PaginaTcc({ params, searchParams }: { params: Prom
 
           <div>
             <SecaoTitulo>Etapas do TCC</SecaoTitulo>
-            <p className="mb-3 text-xs text-aco">As etapas podem ser enviadas em qualquer ordem (RN11). Uma etapa só conta como concluída após a aprovação do orientador (RN10).</p>
+            <p className="mb-3 text-xs text-aco">As etapas podem ser enviadas em qualquer ordem. Uma etapa só conta como concluída após a aprovação do orientador.</p>
             <ol className="space-y-2">
               {tcc.etapas.map((e) => (
                 <li key={e.id}>
@@ -106,10 +106,10 @@ export default async function PaginaTcc({ params, searchParams }: { params: Prom
               <p className="rotulo-mono mb-3 text-aco">Vínculos</p>
               {!tcc.orientadorId && (
                 <div className="mb-5">
-                  <p className="mb-2 text-sm font-semibold">Convidar orientador (UC03)</p>
+                  <p className="mb-2 text-sm font-semibold">Convidar orientador</p>
                   {oriPendente ? (
                     <p className="rounded-lg bg-ouro-100 p-3 text-xs text-ouro-700">
-                      Convite enviado a <strong>{(oriPendente as any).professor}</strong> {haQuanto((oriPendente as any).criado_em)}. Aguardando aceite (RN07).
+                      Convite enviado a <strong>{(oriPendente as any).professor}</strong> {haQuanto((oriPendente as any).criado_em)}. Aguardando aceite.
                     </p>
                   ) : (
                     <form action={convidarOrientadorAction} className="space-y-2">
@@ -124,10 +124,10 @@ export default async function PaginaTcc({ params, searchParams }: { params: Prom
               )}
               {tcc.podeReceberIntegrante() && souCriador && (
                 <div>
-                  <p className="mb-2 text-sm font-semibold">Convidar parceiro de dupla (UC02)</p>
+                  <p className="mb-2 text-sm font-semibold">Convidar parceiro de dupla</p>
                   {dupPendente ? (
                     <p className="rounded-lg bg-ouro-100 p-3 text-xs text-ouro-700">
-                      Convite enviado a <strong>{(dupPendente as any).convidado}</strong> {haQuanto((dupPendente as any).criado_em)}. O vínculo só vale após o aceite (RN03).
+                      Convite enviado a <strong>{(dupPendente as any).convidado}</strong> {haQuanto((dupPendente as any).criado_em)}. O vínculo só vale após o aceite.
                     </p>
                   ) : (
                     <form action={convidarParceiroAction} className="space-y-2">

@@ -41,7 +41,7 @@ export default async function PainelCoordenacao({ searchParams }: { searchParams
 
   return (
     <>
-      <Titulo sub="UC10 · Visão geral dos TCCs do curso de Ciência da Computação.">Painel da coordenação</Titulo>
+      <Titulo sub="Visão geral dos TCCs do curso de Ciência da Computação.">Painel da coordenação</Titulo>
       <Aviso ok={sp.ok} erro={sp.erro} />
 
       <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-5">

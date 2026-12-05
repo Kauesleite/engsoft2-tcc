@@ -14,7 +14,7 @@ export default async function PainelProfessor({ searchParams }: { searchParams: 
 
   return (
     <>
-      <Titulo sub="UC09 · Acompanhe seus orientandos e as entregas que aguardam sua análise.">Painel do orientador</Titulo>
+      <Titulo sub="Acompanhe seus orientandos e as entregas que aguardam sua análise.">Painel do orientador</Titulo>
       <Aviso ok={sp.ok} erro={sp.erro} />
 
       <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
@@ -26,7 +26,7 @@ export default async function PainelProfessor({ searchParams }: { searchParams: 
 
       {d.convites.length > 0 && (
         <div className="mb-6">
-          <SecaoTitulo contagem={d.convites.length}>Convites de orientação · UC04</SecaoTitulo>
+          <SecaoTitulo contagem={d.convites.length}>Convites de orientação</SecaoTitulo>
           <div className="space-y-3">
             {d.convites.map((c: any) => (
               <Cartao key={c.id} className="border-ouro-500/50 bg-ouro-100/40">
@@ -35,7 +35,7 @@ export default async function PainelProfessor({ searchParams }: { searchParams: 
                   {c.alunos ? <> ({c.alunos})</> : null}.
                 </p>
                 <p className="mt-1 text-sm text-grafite-700">{c.resumo}</p>
-                <p className="mt-1 text-xs text-aco">A orientação só fica ativa após o seu aceite (RN07). Enviado {haQuanto(c.criado_em)}.</p>
+                <p className="mt-1 text-xs text-aco">A orientação só fica ativa após o seu aceite. Enviado {haQuanto(c.criado_em)}.</p>
                 <form action={responderOrientacaoAction} className="mt-3 flex flex-wrap gap-2">
                   <input type="hidden" name="conviteId" value={c.id} />
                   <button name="decisao" value="aceitar" className="min-h-11 rounded-lg bg-verde-900 px-4 text-sm font-semibold text-white hover:bg-verde-700">
